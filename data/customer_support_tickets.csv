@@ -1,0 +1,201 @@
+ticket_id,text,category,priority
+TICKET-1409,The install failed with error code 505.,Technical Issue,Medium
+TICKET-5012,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-3286,Update my credit card information.,Billing Inquiry,Medium
+TICKET-9935,The install failed with error code 505.,Technical Issue,Medium
+TICKET-7912,How do I change my background in a video call?,Technical Issue,Low
+TICKET-1488,Outlook is not syncing emails.,Technical Issue,High
+TICKET-4582,How do I change my background in a video call?,Technical Issue,Low
+TICKET-9279,Update my credit card information.,Billing Inquiry,Medium
+TICKET-1434,I can't log in to the portal.,Account Access,High
+TICKET-4257,How do I enable 2FA?,Account Access,Medium
+TICKET-7873,How do I enable 2FA?,Account Access,Medium
+TICKET-8359,Update my credit card information.,Billing Inquiry,Medium
+TICKET-5557,Change my display name.,Account Access,Low
+TICKET-3615,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-6574,I love the new co-pilot features!,Product Feedback,Low
+TICKET-3547,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-6514,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-2519,The install failed with error code 505.,Technical Issue,Medium
+TICKET-2584,Please add support for Linux.,Product Feedback,Low
+TICKET-6635,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-5333,I can't log in to the portal.,Account Access,High
+TICKET-8527,Outlook is not syncing emails.,Technical Issue,High
+TICKET-3045,How do I enable 2FA?,Account Access,Medium
+TICKET-2291,Please add support for Linux.,Product Feedback,Low
+TICKET-5803,How do I enable 2FA?,Account Access,Medium
+TICKET-6925,I can't log in to the portal.,Account Access,High
+TICKET-4150,Change my display name.,Account Access,Low
+TICKET-1750,How do I change my background in a video call?,Technical Issue,Low
+TICKET-5741,Update my credit card information.,Billing Inquiry,Medium
+TICKET-4814,How do I change my background in a video call?,Technical Issue,Low
+TICKET-7227,The install failed with error code 505.,Technical Issue,Medium
+TICKET-8428,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-3664,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-6820,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-5374,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-3803,How do I change my background in a video call?,Technical Issue,Low
+TICKET-5010,How do I enable 2FA?,Account Access,Medium
+TICKET-8573,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-5422,Please add support for Linux.,Product Feedback,Low
+TICKET-4598,How do I enable 2FA?,Account Access,Medium
+TICKET-1916,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-1525,Update my credit card information.,Billing Inquiry,Medium
+TICKET-7572,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-2084,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-6155,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-9179,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-8517,Please add support for Linux.,Product Feedback,Low
+TICKET-5339,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-5040,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-9830,How do I enable 2FA?,Account Access,Medium
+TICKET-8019,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-7543,Change my display name.,Account Access,Low
+TICKET-4593,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-9348,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-2489,I forgot my password and cannot reset it.,Account Access,High
+TICKET-2796,Outlook is not syncing emails.,Technical Issue,High
+TICKET-3621,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-2040,I love the new co-pilot features!,Product Feedback,Low
+TICKET-7252,Please add support for Linux.,Product Feedback,Low
+TICKET-8668,I can't log in to the portal.,Account Access,High
+TICKET-5119,"Unlock my account, it says locked due to attempts.",Account Access,High
+TICKET-1188,How do I enable 2FA?,Account Access,Medium
+TICKET-9797,The install failed with error code 505.,Technical Issue,Medium
+TICKET-6573,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-5808,The install failed with error code 505.,Technical Issue,Medium
+TICKET-3591,I love the new co-pilot features!,Product Feedback,Low
+TICKET-1053,The search function needs improvement.,Product Feedback,Medium
+TICKET-9201,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-9317,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-5889,The install failed with error code 505.,Technical Issue,Medium
+TICKET-4258,"Unlock my account, it says locked due to attempts.",Account Access,High
+TICKET-7126,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-9837,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-1009,"Unlock my account, it says locked due to attempts.",Account Access,High
+TICKET-6310,I can't log in to the portal.,Account Access,High
+TICKET-1319,I forgot my password and cannot reset it.,Account Access,High
+TICKET-6947,The install failed with error code 505.,Technical Issue,Medium
+TICKET-4923,Cancel my subscription immediately.,Billing Inquiry,High
+TICKET-4946,Outlook is not syncing emails.,Technical Issue,High
+TICKET-2290,Change my display name.,Account Access,Low
+TICKET-8962,How do I change my background in a video call?,Technical Issue,Low
+TICKET-9727,How do I change my background in a video call?,Technical Issue,Low
+TICKET-3103,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-3705,I forgot my password and cannot reset it.,Account Access,High
+TICKET-9645,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-7932,I can't log in to the portal.,Account Access,High
+TICKET-9835,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-6107,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-7118,Please add support for Linux.,Product Feedback,Low
+TICKET-9479,The search function needs improvement.,Product Feedback,Medium
+TICKET-2982,The search function needs improvement.,Product Feedback,Medium
+TICKET-4681,Update my credit card information.,Billing Inquiry,Medium
+TICKET-6539,How do I change my background in a video call?,Technical Issue,Low
+TICKET-4770,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-4608,Change my display name.,Account Access,Low
+TICKET-2163,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-4750,Outlook is not syncing emails.,Technical Issue,High
+TICKET-1514,How do I change my background in a video call?,Technical Issue,Low
+TICKET-2160,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-4899,"Unlock my account, it says locked due to attempts.",Account Access,High
+TICKET-8953,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-9834,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-8744,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-8749,Update my credit card information.,Billing Inquiry,Medium
+TICKET-4119,I love the new co-pilot features!,Product Feedback,Low
+TICKET-2588,The install failed with error code 505.,Technical Issue,Medium
+TICKET-6804,I love the new co-pilot features!,Product Feedback,Low
+TICKET-7735,I love the new co-pilot features!,Product Feedback,Low
+TICKET-1887,The search function needs improvement.,Product Feedback,Medium
+TICKET-1993,The install failed with error code 505.,Technical Issue,Medium
+TICKET-6559,Please add support for Linux.,Product Feedback,Low
+TICKET-5073,The install failed with error code 505.,Technical Issue,Medium
+TICKET-4116,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-8350,How do I enable 2FA?,Account Access,Medium
+TICKET-7912,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-5563,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-5092,The search function needs improvement.,Product Feedback,Medium
+TICKET-8260,How do I change my background in a video call?,Technical Issue,Low
+TICKET-2604,How do I enable 2FA?,Account Access,Medium
+TICKET-9856,Outlook is not syncing emails.,Technical Issue,High
+TICKET-2528,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-3724,Update my credit card information.,Billing Inquiry,Medium
+TICKET-8956,I love the new co-pilot features!,Product Feedback,Low
+TICKET-4502,I forgot my password and cannot reset it.,Account Access,High
+TICKET-1960,Please add support for Linux.,Product Feedback,Low
+TICKET-7209,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-7396,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-8454,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-7930,Cancel my subscription immediately.,Billing Inquiry,High
+TICKET-8973,How do I enable 2FA?,Account Access,Medium
+TICKET-4111,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-4566,Cancel my subscription immediately.,Billing Inquiry,High
+TICKET-9883,Outlook is not syncing emails.,Technical Issue,High
+TICKET-6138,Outlook is not syncing emails.,Technical Issue,High
+TICKET-1821,Outlook is not syncing emails.,Technical Issue,High
+TICKET-8811,Change my display name.,Account Access,Low
+TICKET-9701,"Unlock my account, it says locked due to attempts.",Account Access,High
+TICKET-1931,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-2312,"Unlock my account, it says locked due to attempts.",Account Access,High
+TICKET-2122,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-2113,I can't log in to the portal.,Account Access,High
+TICKET-7615,Update my credit card information.,Billing Inquiry,Medium
+TICKET-5033,The install failed with error code 505.,Technical Issue,Medium
+TICKET-1651,Change my display name.,Account Access,Low
+TICKET-2343,I can't log in to the portal.,Account Access,High
+TICKET-9565,I love the new co-pilot features!,Product Feedback,Low
+TICKET-5272,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-6147,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-5351,Update my credit card information.,Billing Inquiry,Medium
+TICKET-3144,Please add support for Linux.,Product Feedback,Low
+TICKET-8491,Cancel my subscription immediately.,Billing Inquiry,High
+TICKET-2188,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-8508,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-2638,I can't log in to the portal.,Account Access,High
+TICKET-9808,How do I change my background in a video call?,Technical Issue,Low
+TICKET-9288,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-3170,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-2127,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-7054,Update my credit card information.,Billing Inquiry,Medium
+TICKET-3584,Cancel my subscription immediately.,Billing Inquiry,High
+TICKET-9900,The search function needs improvement.,Product Feedback,Medium
+TICKET-9666,Cancel my subscription immediately.,Billing Inquiry,High
+TICKET-5905,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-3200,The install failed with error code 505.,Technical Issue,Medium
+TICKET-2891,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-3546,The install failed with error code 505.,Technical Issue,Medium
+TICKET-5616,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-4450,I can't log in to the portal.,Account Access,High
+TICKET-4335,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-9280,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-5114,I forgot my password and cannot reset it.,Account Access,High
+TICKET-2512,Outlook is not syncing emails.,Technical Issue,High
+TICKET-5533,I love the new co-pilot features!,Product Feedback,Low
+TICKET-1058,Outlook is not syncing emails.,Technical Issue,High
+TICKET-3143,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-3647,Why did my bill increase this month?,Billing Inquiry,Medium
+TICKET-8007,The search function needs improvement.,Product Feedback,Medium
+TICKET-1158,How do I enable 2FA?,Account Access,Medium
+TICKET-2232,The install failed with error code 505.,Technical Issue,Medium
+TICKET-9938,Screen sharing is lagging significantly.,Technical Issue,Medium
+TICKET-7049,Outlook is not syncing emails.,Technical Issue,High
+TICKET-3426,Change my display name.,Account Access,Low
+TICKET-3088,I love the new co-pilot features!,Product Feedback,Low
+TICKET-6050,Outlook is not syncing emails.,Technical Issue,High
+TICKET-1653,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-4441,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-2684,Update my credit card information.,Billing Inquiry,Medium
+TICKET-7658,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-3532,I can't log in to the portal.,Account Access,High
+TICKET-3662,Update my credit card information.,Billing Inquiry,Medium
+TICKET-7755,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-3938,My computer crashes when I open Teams.,Technical Issue,High
+TICKET-7745,It would be great to have a dark mode for this feature.,Product Feedback,Low
+TICKET-5371,Update my credit card information.,Billing Inquiry,Medium
+TICKET-2771,I was charged twice for my subscription.,Billing Inquiry,High
+TICKET-1634,Please add support for Linux.,Product Feedback,Low
+TICKET-4644,I forgot my password and cannot reset it.,Account Access,High
+TICKET-8541,Where can I download my latest invoice?,Billing Inquiry,Low
+TICKET-6000,The new update is very confusing to navigate.,Product Feedback,Medium
+TICKET-4652,Update my credit card information.,Billing Inquiry,Medium

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.vscode/
+.idea/
+*.pkl
+# specific model files if we want to ignore them (user asked for "models/" structure, usually we don't commit large models, but these are small sklearn models. I will leave them in for the 'demo' aspect unless they are huge.)
+# logical to ignore synthetic data if re-generated, but for a "ready-to-go" repo, we often commit the csv.
